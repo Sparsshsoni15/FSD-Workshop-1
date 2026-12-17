@@ -1,0 +1,23 @@
+{
+  "name": "fsd-workshop-1",
+  "version": "1.0.0",
+  "description": "Learning Express.js",
+  "homepage": "https://github.com/Sparsshsoni15/FSD-Workshop-1#readme",
+  "bugs": {
+    "url": "https://github.com/Sparsshsoni15/FSD-Workshop-1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sparsshsoni15/FSD-Workshop-1.git"
+  },
+  "license": "ISC",
+  "author": "Prachi",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
